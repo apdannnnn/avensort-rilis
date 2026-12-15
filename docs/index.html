@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cara pasang AvenSort</title>
-<meta name="description" content="Cara mengunduh, memasang, dan mengaktifkan AvenSort di Mac dan Windows.">
+<meta name="description" content="Cara mengunduh, memasang, dan mengaktifkan AvenSort di Mac dan Windows, dengan video dan langkah bergambar.">
 <style>
   :root {
     --bg: #111113;
@@ -36,6 +36,8 @@
   }
   .pilih a span { display: block; font-weight: 400; font-size: 15px; color: var(--dim); margin-top: 2px; }
   section { margin-top: 72px; padding-top: 8px; }
+  video, .langkah img { width: 100%; height: auto; display: block; border-radius: 16px; background: #000; }
+  video { margin: 18px 0 18px; aspect-ratio: 16 / 9; }
   .unduh {
     display: inline-block; margin: 4px 0 6px; padding: 14px 22px; border-radius: 12px; background: var(--ink); color: var(--bg);
     font-weight: 700; text-decoration: none;
@@ -62,7 +64,7 @@
 <body>
 <main>
   <h1>Cara pasang AvenSort</h1>
-  <p>Pilih komputermu, unduh installernya, lalu aktifkan dengan kode yang kamu terima setelah membeli. Pengaturan keamanan di langkah awal cukup dilakukan sekali.</p>
+  <p>Pilih komputermu. Tonton videonya (sekitar 1 menit), atau ikuti langkah bergambar di bawahnya. Pengaturan keamanan di langkah awal cukup dilakukan sekali.</p>
   <div class="pilih">
     <a href="#mac">Mac<span>Chip Apple (M1 atau lebih baru), macOS 12 Monterey ke atas</span></a>
     <a href="#windows">Windows<span>Windows 10 atau 11, 64-bit</span></a>
@@ -70,61 +72,117 @@
 
   <section id="mac">
     <h2>Mac</h2>
-    <a class="unduh" href="https://github.com/apdannnnn/avensort-rilis/releases/download/v1.0.0/AvenSort.dmg">Unduh AvenSort untuk Mac (±44 MB)</a>
+    <video controls preload="metadata" playsinline poster="gambar/poster-mac.jpg" src="video/AvenSort-Cara-Pasang-Mac.mp4"></video>
+    <a class="unduh" href="https://github.com/apdannnnn/avensort-rilis/releases/latest/download/AvenSort.dmg">Unduh AvenSort untuk Mac (±44 MB)</a>
     <p class="syarat">Mac dengan chip Apple (M1 atau lebih baru) dan macOS 12 Monterey ke atas. Mac Intel belum bisa.</p>
     <ol>
       <li class="langkah">
-        <h3>Buka installer dan pindahkan ke Applications</h3>
-        <p>Buka berkas <b>AvenSort.dmg</b> yang baru diunduh. Seret ikon <b>AvenSort</b> ke folder <b>Applications</b> (ikuti panah di jendelanya).</p>
+        <h3>Buka installer</h3>
+        <p>Unduh <b>AvenSort.dmg</b>, lalu klik dua kali file-nya di folder Downloads.</p>
+        <img src="gambar/mac-1.jpg" width="1040" height="840" alt="File AvenSort.dmg di folder Downloads" loading="lazy">
       </li>
       <li class="langkah">
-        <h3>Buka AvenSort untuk pertama kali</h3>
-        <p><b>macOS 14 ke bawah:</b> buka folder Applications, klik-kanan <b>AvenSort</b>, pilih <b>Open</b>, lalu <b>Open</b> sekali lagi.</p>
-        <p><b>macOS 15 Sequoia ke atas:</b> klik dua kali AvenSort. Kalau macOS menolak membukanya, buka <b>System Settings</b> (Pengaturan Sistem), masuk <b>Privacy &amp; Security</b> (Privasi &amp; Keamanan), scroll ke paling bawah sampai ada tulisan tentang AvenSort, lalu klik <b>Open Anyway</b> dan <b>Open</b>.</p>
-        <div class="catat"><p>Langkah ini muncul karena aplikasinya belum memakai sertifikat digital berbayar. Cukup sekali; sesudahnya AvenSort terbuka seperti aplikasi biasa.</p></div>
-      </li>
-    </ol>
-  </section>
-
-  <section id="windows">
-    <h2>Windows</h2>
-    <a class="unduh" href="https://github.com/apdannnnn/avensort-rilis/releases/download/v1.0.0/AvenSort-Setup.exe">Unduh AvenSort untuk Windows (±52 MB)</a>
-    <p class="syarat">Windows 10 atau 11, 64-bit. Kalau tidak mau memasang, ada juga <a href="https://github.com/apdannnnn/avensort-rilis/releases/download/v1.0.0/AvenSort.exe">versi portable</a> yang langsung dijalankan.</p>
-    <ol>
-      <li class="langkah">
-        <h3>Jalankan installer</h3>
-        <p>Buka <b>AvenSort-Setup.exe</b> dan ikuti wizard sampai selesai.</p>
-      </li>
-      <li class="langkah">
-        <h3>Kalau muncul "Windows protected your PC"</h3>
-        <p>Klik <b>More info</b>, lalu <b>Run anyway</b>. Kalau diminta izin, klik <b>Yes</b>.</p>
-        <div class="catat"><p>Sama seperti di Mac: ini muncul karena aplikasinya belum bersertifikat digital berbayar, dan cukup sekali.</p></div>
+        <h3>Seret ke Applications</h3>
+        <p>Di jendela yang terbuka, seret ikon <b>AvenSort</b> ke folder <b>Applications</b> di sebelahnya.</p>
+        <img src="gambar/mac-2.jpg" width="1040" height="840" alt="Ikon AvenSort diseret ke folder Applications" loading="lazy">
       </li>
       <li class="langkah">
         <h3>Buka AvenSort</h3>
-        <p>Buka dari Start Menu atau ikon di Desktop.</p>
+        <p>Buka folder <b>Applications</b>, lalu klik dua kali <b>AvenSort</b>.</p>
+        <img src="gambar/mac-3.jpg" width="1040" height="840" alt="AvenSort di folder Applications" loading="lazy">
       </li>
-    </ol>
-  </section>
-
-  <section id="aktivasi">
-    <h2>Aktivasi (Mac dan Windows)</h2>
-    <p>Saat dibuka pertama kali, AvenSort meminta kunci lisensi. Kamu tukar <b>kode pembelian</b> dari toko menjadi kunci itu.</p>
-    <ol>
+      <li class="langkah">
+        <h3>macOS menolak sekali, itu wajar</h3>
+        <p>AvenSort belum memakai sertifikat Apple berbayar, jadi macOS bertanya dulu. Klik <b>Done</b>. Jangan pilih Move to Trash.</p>
+        <img src="gambar/mac-4.jpg" width="1040" height="840" alt="Dialog “AvenSort” Not Opened dengan tombol Done" loading="lazy">
+      </li>
+      <li class="langkah">
+        <h3>Izinkan di System Settings</h3>
+        <p>Buka <b>System Settings</b> (menu Apple di pojok kiri atas), pilih <b>Privacy &amp; Security</b>, gulir ke bawah sampai bagian Security, lalu klik <b>Open Anyway</b> di baris AvenSort.</p>
+        <img src="gambar/mac-5.jpg" width="1040" height="840" alt="Privacy & Security dengan tombol Open Anyway" loading="lazy">
+      </li>
+      <li class="langkah">
+        <h3>Konfirmasi sekali lagi</h3>
+        <p>Klik <b>Open Anyway</b> di dialog yang muncul, lalu masukkan password Mac atau pakai Touch ID.</p>
+        <img src="gambar/mac-6.jpg" width="1040" height="840" alt="Dialog Open “AvenSort”? dengan tombol Open Anyway" loading="lazy">
+      </li>
       <li class="langkah">
         <h3>Salin Device ID</h3>
-        <p>Di layar aktivasi AvenSort ada tulisan <b>Device ID</b>. Klik tombol <b>Salin</b> di sebelahnya. Biarkan AvenSort tetap terbuka.</p>
+        <p>AvenSort terbuka dengan layar aktivasi. Klik tombol <b>Salin</b> di sebelah <b>Device ID</b>. Biarkan AvenSort tetap terbuka.</p>
+        <img src="gambar/mac-7.jpg" width="1040" height="840" alt="Layar aktivasi AvenSort dengan tombol Salin di sebelah Device ID" loading="lazy">
       </li>
       <li class="langkah">
-        <h3>Tukar kode di halaman aktivasi</h3>
+        <h3>Tukar kode jadi lisensi</h3>
         <p>Buka <a href="https://license.avenlabs.id">license.avenlabs.id</a>. Tempel <b>Device ID</b>, lalu isi <b>Kode pembelian</b> (bentuknya <span class="kode">AVST-XXXX-XXXX</span>, ada di struk, email, dan halaman unduh dari toko). Klik <b>Aktivasi &amp; Ambil Lisensi</b>, lalu <b>Salin Lisensi</b>.</p>
+        <img src="gambar/mac-8.jpg" width="1040" height="840" alt="Halaman license.avenlabs.id dengan lisensi dan tombol Salin Lisensi" loading="lazy">
       </li>
       <li class="langkah">
         <h3>Tempel lisensi di AvenSort</h3>
         <p>Kembali ke AvenSort, tempel lisensinya di kolom kunci, lalu klik <b>Aktivasi</b>. Aplikasi terbuka, dan sesudah itu jalan tanpa internet.</p>
+        <img src="gambar/mac-9.jpg" width="1040" height="840" alt="Lisensi ditempel di AvenSort, tombol Aktivasi" loading="lazy">
       </li>
     </ol>
-    <div class="catat"><p>Satu kode untuk satu perangkat. Kalau ganti komputer atau kehilangan perangkat, hubungi kami lewat WhatsApp supaya kodenya dilepas dari perangkat lama.</p></div>
+    <div class="catat"><p>Langkah 4 sampai 6 cukup sekali. Sesudah itu AvenSort terbuka seperti aplikasi lain.</p></div>
+    <div class="catat"><p><b>macOS 14 ke bawah:</b> langkah 4 sampai 6 diganti satu langkah. Di folder Applications, klik-kanan <b>AvenSort</b>, pilih <b>Open</b>, lalu klik <b>Open</b> sekali lagi.</p></div>
+  </section>
+
+  <section id="windows">
+    <h2>Windows</h2>
+    <video controls preload="metadata" playsinline poster="gambar/poster-win.jpg" src="video/AvenSort-Cara-Pasang-Win.mp4"></video>
+    <a class="unduh" href="https://github.com/apdannnnn/avensort-rilis/releases/latest/download/AvenSort-Setup.exe">Unduh AvenSort untuk Windows (±51 MB)</a>
+    <p class="syarat">Windows 10 atau 11, 64-bit. Kalau tidak mau memasang, ada juga <a href="https://github.com/apdannnnn/avensort-rilis/releases/latest/download/AvenSort.exe">versi portable</a> yang langsung dijalankan.</p>
+    <ol>
+      <li class="langkah">
+        <h3>Unduh dan buka installer</h3>
+        <p>Unduh <b>AvenSort-Setup.exe</b>, lalu klik dua kali file-nya di folder Downloads.</p>
+        <img src="gambar/win-1.jpg" width="1040" height="840" alt="File AvenSort-Setup.exe di folder Downloads" loading="lazy">
+      </li>
+      <li class="langkah">
+        <h3>Windows bertanya dulu</h3>
+        <p>Muncul <b>Windows protected your PC</b> karena installer ini belum bersertifikat digital berbayar. Klik <b>More info</b>.</p>
+        <img src="gambar/win-2.jpg" width="1040" height="840" alt="Dialog Windows protected your PC dengan tautan More info" loading="lazy">
+      </li>
+      <li class="langkah">
+        <h3>Jalankan installer</h3>
+        <p>Klik <b>Run anyway</b>. Kalau diminta izin, klik <b>Yes</b>.</p>
+        <img src="gambar/win-3.jpg" width="1040" height="840" alt="Tombol Run anyway" loading="lazy">
+      </li>
+      <li class="langkah">
+        <h3>Pasang</h3>
+        <p>Ikuti wizardnya: klik <b>Next</b> sampai ada tombol <b>Install</b>, lalu klik <b>Install</b> dan tunggu sampai selesai. Ikon di Desktop boleh dicentang kalau mau.</p>
+        <img src="gambar/win-4.jpg" width="1040" height="840" alt="Installer AvenSort, halaman Select Additional Tasks" loading="lazy">
+      </li>
+      <li class="langkah">
+        <h3>Buka AvenSort</h3>
+        <p>Biarkan <b>Jalankan AvenSort sekarang</b> tercentang, lalu klik <b>Finish</b>. Berikutnya AvenSort bisa dibuka dari Start Menu atau ikon di Desktop.</p>
+        <img src="gambar/win-5.jpg" width="1040" height="840" alt="Installer selesai, tombol Finish" loading="lazy">
+      </li>
+      <li class="langkah">
+        <h3>Salin Device ID</h3>
+        <p>AvenSort terbuka dengan layar aktivasi. Klik tombol <b>Salin</b> di sebelah <b>Device ID</b>. Biarkan AvenSort tetap terbuka.</p>
+        <img src="gambar/win-6.jpg" width="1040" height="840" alt="Layar aktivasi AvenSort dengan tombol Salin di sebelah Device ID" loading="lazy">
+      </li>
+      <li class="langkah">
+        <h3>Tukar kode jadi lisensi</h3>
+        <p>Buka <a href="https://license.avenlabs.id">license.avenlabs.id</a>. Tempel <b>Device ID</b>, lalu isi <b>Kode pembelian</b> (bentuknya <span class="kode">AVST-XXXX-XXXX</span>, ada di struk, email, dan halaman unduh dari toko). Klik <b>Aktivasi &amp; Ambil Lisensi</b>, lalu <b>Salin Lisensi</b>.</p>
+        <img src="gambar/win-7.jpg" width="1040" height="840" alt="Halaman license.avenlabs.id dengan lisensi dan tombol Salin Lisensi" loading="lazy">
+      </li>
+      <li class="langkah">
+        <h3>Tempel lisensi di AvenSort</h3>
+        <p>Kembali ke AvenSort, tempel lisensinya di kolom kunci, lalu klik <b>Aktivasi</b>. Aplikasi terbuka, dan sesudah itu jalan tanpa internet.</p>
+        <img src="gambar/win-8.jpg" width="1040" height="840" alt="Lisensi ditempel di AvenSort, tombol Aktivasi" loading="lazy">
+      </li>
+    </ol>
+    <div class="catat"><p>Peringatan Windows hanya muncul sekali, waktu memasang.</p></div>
+  </section>
+
+  <section id="lisensi">
+    <h2>Lisensi</h2>
+    <ul>
+      <li>Satu kode untuk satu perangkat. Kode terkunci ke perangkat pertama yang mengaktifkannya.</li>
+      <li>Sesudah aktivasi, AvenSort jalan tanpa internet.</li>
+      <li>Ganti komputer atau kehilangan perangkat? Hubungi kami lewat WhatsApp supaya kodenya dilepas dari perangkat lama.</li>
+    </ul>
   </section>
 
   <footer>
